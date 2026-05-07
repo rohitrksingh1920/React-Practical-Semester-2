@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 20px;
+}
+
+
+.navbar {
+  background-color: #222;
+  padding: 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  color: yellow;
+}
+
+
+.live-container {
+  margin-top: 20px;
+}
+
+.live-container input {
+  padding: 10px;
+  width: 250px;
+  margin-top: 10px;
+}
+
+.live-container h3 {
+  color: blue;
+}
+
+
+.page {
+  margin-top: 30px;
+  font-size: 24px;
+}
